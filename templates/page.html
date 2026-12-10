@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} — {{ config.title }}</title>
+<style>
+  /* Catppuccin Mocha */
+  :root {
+    --base:#1e1e2e; --mantle:#181825; --surface0:#313244;
+    --text:#cdd6f4; --subtext:#a6adc8; --blue:#89b4fa; --lavender:#b4befe;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--base); color:var(--text);
+         font-family: system-ui, -apple-system, sans-serif; line-height:1.7; }
+  main { max-width:680px; margin:0 auto; padding:3rem 1.5rem; }
+  h1 { color:var(--lavender); font-weight:600; margin-bottom:0.25rem; }
+  time { color:var(--subtext); font-size:0.9rem; }
+  article { margin-top:2rem; }
+  a { color:var(--blue); }
+  .back { display:inline-block; margin-bottom:1.5rem; font-size:0.9rem; text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">&larr; home</a>
+  <h1>{{ page.title }}</h1>
+  {% if page.date %}<time>{{ page.date | date(format="%B %e, %Y") }}</time>{% endif %}
+  <article>{{ page.content | safe }}</article>
+</main>
+</body>
+</html>

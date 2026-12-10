@@ -1,0 +1,29 @@
++++
+title = "Lorem Ipsum: A Demo Post"
+date = 2026-12-10
+template = "page.html"
++++
+
+This is a demo post to prove the publishing pipeline works end to end:
+markdown in the repo, Zola build in CI, static files on the edge.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+commodo consequat.
+
+## A heading, because pipelines deserve structure
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+> Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+> accusantium doloremque laudantium.
+
+1. First list item
+2. Second list item
+3. Third list item
+
+When this looks right, the real posts graduate from `posts/` into
+`content/blog/` and this demo comes down.
