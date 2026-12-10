@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ config.title }}</title>
+<style>
+  /* Catppuccin Mocha */
+  :root {
+    --base:#1e1e2e; --mantle:#181825; --surface0:#313244;
+    --text:#cdd6f4; --subtext:#a6adc8; --blue:#89b4fa; --lavender:#b4befe;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:var(--base); color:var(--text);
+    font-family: system-ui, -apple-system, sans-serif; line-height:1.6;
+  }
+  main { max-width:640px; padding:2rem; }
+  h1 { color:var(--lavender); font-weight:600; }
+  p { color:var(--subtext); }
+  .card { background:var(--mantle); border:1px solid var(--surface0); border-radius:12px; padding:2rem; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>Hello, world.</h1>
+    <p>{{ config.description }}</p>
+    <p>Site is live — pipeline works. Posts coming soon.</p>
+  </div>
+</main>
+</body>
+</html>
